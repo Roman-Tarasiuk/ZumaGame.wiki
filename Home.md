@@ -1,2 +1,2 @@
 Welcome to the ZumaGame wiki!
-![](http://oi60.tinypic.com/2a9y0kw.jpg)
+![Class diagram](http://oi60.tinypic.com/2a9y0kw.jpg)
